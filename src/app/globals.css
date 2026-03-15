@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Colors — Core (SOMA Brand) */
+  --color-dark: #1C1C1C;
+  --color-accent: #C4A882;
+  --color-accent-light: #D4B896;
+  --color-accent-warm: #B09070;
+  --color-accent-text: #9A7D55;
+  --color-bg-light: #F5F0EB;
+  --color-bg-warm: #FAF7F4;
+  --color-bg-deep: #111111;
+
+  /* Colors — Text */
+  --color-text-on-dark: #EDEDED;
+  --color-text-muted: #6B6360;
+  --color-text-warm: #8A7560;
+
+  /* Fonts */
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-playfair);
+}
+
+body {
+  background: #FAF7F4;
+  color: #1C1C1C;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  overflow-x: hidden;
+}
+
+/* SOMA Brand photography filter */
+.brand-photo {
+  filter: saturate(0.85) contrast(1.05) brightness(1.02) sepia(0.05);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F0EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4A882;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B09070;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: #C4A882;
+  color: #1C1C1C;
+}
+
+/* SOMA heading style — uppercase, wide letter-spacing */
+.soma-heading {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 400;
+}
+
+.soma-display {
+  font-family: var(--font-display), Georgia, serif;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+/* Thin 1px warm sand dividers */
+.soma-divider {
+  border-color: #C4A882;
+  border-width: 1px;
+  opacity: 0.4;
+}
